@@ -1,0 +1,29 @@
+{
+  "name": "how-did-i-get-here",
+  "version": "1.0.0",
+  "description": "Shows the history of tabs that led you to the current tab, and the navigation history within the current tab.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs --minify",
+    "dev": "node scripts/build.mjs --watch",
+    "package": "npm run build && web-ext build --source-dir dist --artifacts-dir artifacts --overwrite-dest",
+    "start": "web-ext run --source-dir dist",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.7.0",
+    "@types/webextension-polyfill": "^0.10.7",
+    "esbuild": "^0.28.1",
+    "eslint": "^9.7.0",
+    "typescript": "^5.5.4",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^4.1.9",
+    "web-ext": "^10.4.0"
+  },
+  "dependencies": {
+    "webextension-polyfill": "^0.12.0"
+  }
+}

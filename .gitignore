@@ -1,0 +1,11 @@
+node_modules/
+dist/
+artifacts/
+.claude/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# logs
+*.log

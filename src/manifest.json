@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "short_name": "__MSG_extensionNameShort__",
+  "version": "1.0.0",
+  "author": "tglagcs",
+
+  "description": "__MSG_extensionDescription__",
+  "homepage_url": "https://github.com/tglagcs/hdigh",
+
+  "action": {
+    "default_icon": "icons/icon-dark.svg",
+    "default_title": "__MSG_browserActionButtonTitle__",
+    "default_popup": "popup/popup.html",
+    "theme_icons": [
+      {
+        "dark": "icons/icon-light.svg",
+        "light": "icons/icon-dark.svg",
+        "size": 32
+      }
+    ]
+  },
+
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; img-src * data:; script-src 'self'; object-src 'self'"
+  },
+  "icons": {
+    "48": "icons/icon-large.svg",
+    "96": "icons/icon-large.svg"
+  },
+  "default_locale": "en",
+
+  "background": {
+    "scripts": ["background/index.js"]
+  },
+
+  "permissions": [
+    "tabs",
+    "webNavigation",
+    "storage"
+  ],
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "how-did-i-get-here@tglagcs.github.io",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  }
+}

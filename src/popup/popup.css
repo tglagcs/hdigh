@@ -1,0 +1,139 @@
+:root {
+  --bg: #ffffff;
+  --bg-header: #f7f8fa;
+  --text: #1b1d21;
+  --text-muted: #6b7280;
+  --border: #e3e5e8;
+  --hover: rgba(60, 110, 240, 0.08);
+  --accent: #3c6ef0;
+  --radius: 8px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1e1f22;
+    --bg-header: #25262a;
+    --text: #e7e9ec;
+    --text-muted: #9aa0a8;
+    --border: #34363a;
+    --hover: rgba(120, 160, 255, 0.12);
+    --accent: #7aa2ff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 340px;
+  max-width: 420px;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+}
+
+h1, h2 {
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style-type: none;
+}
+
+.invisible {
+  display: none !important;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background-color: var(--bg-header);
+  border-bottom: 1px solid var(--border);
+}
+
+header .title {
+  font-size: 1.05em;
+  font-weight: 600;
+}
+
+main {
+  padding: 6px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.longInfoText {
+  display: block;
+  padding: 16px 12px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.favicon {
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.tabRow {
+  margin: 1px 0;
+}
+
+.tabContent {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.tabContent .title {
+  font-size: 1em;
+  font-weight: normal;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tabContent:hover,
+.tabContent:focus-visible {
+  background-color: var(--hover);
+  outline: none;
+}
+
+/* ancestor tabs (opener tree) get a connecting rail on the left */
+.ancestorRow .tabContent {
+  margin-left: 4px;
+  border-left: 2px solid var(--border);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+/* same-tab navigation history is indented further, indicating it's nested under the tab */
+.historyRow .tabContent {
+  margin-left: 16px;
+  border-left: 2px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+/* still clickable (e.g. to jump back here after going further back/forward),
+   just visually marked as where the tab currently is */
+.currentRow .tabContent {
+  font-weight: 600;
+}
+
+.closedTab .title {
+  color: var(--text-muted);
+}
