@@ -1,4 +1,8 @@
+<div align="center">
+  
 <h1>🕒 hdigh &nbsp; <a href="https://addons.mozilla.org/ru/firefox/addon/hdigh/"><img src="https://blog.mozilla.org/addons/files/2020/04/get-the-addon-fx-apr-2020.svg" height="42"></a></h1>
+
+</div>
 
 > [!IMPORTANT]
 > This extension is currently awaiting review on [addons.mozilla.org](https://addons.mozilla.org/) and isn't published yet. For now, you'll need to build it yourself - see [Development](#development) below.
