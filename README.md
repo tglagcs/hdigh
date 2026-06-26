@@ -4,9 +4,6 @@
 
 </div>
 
-> [!IMPORTANT]
-> This extension is currently awaiting review on [addons.mozilla.org](https://addons.mozilla.org/) and isn't published yet. For now, you'll need to build it yourself - see [Development](#development) below.
-
 Shows you the path of tabs that led you here - which tab opened which - plus the pages you visited within the current tab. Lost in tabs? This add-on helps you find your way back.
 
 ![Popup preview](assets/preview.png)
